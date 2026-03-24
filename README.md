@@ -144,7 +144,7 @@ O Proxy (`BauProxy`) controla o acesso ao `BauReal`, permitindo:
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **devlucasfernandes02**
+Desenvolvido por **Squeiroz35**
 
 ---
 
